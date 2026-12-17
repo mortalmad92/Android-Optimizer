@@ -8,9 +8,7 @@ A Windows desktop tool for checking Android devices and compiling eligible apps 
 
 | Download | Use |
 | --- | --- |
-| [AndroidOptimizer3.exe](https://github.com/mortalmad92/Android-Optimizer-2.3/releases/download/v3.0.0/AndroidOptimizer3.exe) | Regular mode with per-user settings |
-| [Portable ZIP](https://github.com/mortalmad92/Android-Optimizer-2.3/releases/download/v3.0.0/AndroidOptimizer-3.0-portable.zip) | Run the EXE directly or extract the portable ZIP to a writable folder. Keep portable.flag beside the EXE. |
-| [SHA256SUMS.txt](SHA256SUMS.txt) | Compare the file hash with the entry for your download. |
+| [[AndroidOptimizer3.exe](https://github.com/mortalmad92/Android-Optimizer-2.3/releases/download/v3.0.0/AndroidOptimizer3.exe)](https://github.com/mortalmad92/Android-Optimizer/releases/tag/Android-Optimizer-3.0) | Regular mode with per-user settings |
 
 The repository retains its original name for compatibility with update checks. The application version is 3.0.0.
 
