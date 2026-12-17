@@ -1,0 +1,3 @@
+0f8c5c6902de580ac7149de93f36f938a8729ec333e4eacc41b00d4a1258e3d7  AndroidOptimizer3.exe
+0e2cd48449f24a05526304f97d3032072e31c87996acca2e40f966a1fa330b90  AndroidOptimizer-3.0-portable.zip
+53cf7d6dae20f0ce49d498bd31a998f87497a3adaecd22f92c9a70dca107bc08  AndroidOptimizer-3.0-source.zip

@@ -1,0 +1,21 @@
+# Local devices, test artifacts and reports
+Data/
+testdata/
+platform-*/
+*.log
+*.undo
+*.last
+*.dat
+*.bak
+*.tmp
+*.txt
+!SHA256SUMS.txt
+*.png
+*.exe
+*.dll
+*.zip
+portable.flag
+.vs/
+.vscode/
+bin/
+obj/

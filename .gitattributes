@@ -1,0 +1,4 @@
+*.ico binary
+*.cs -text
+*.ps1 -text
+*.xaml -text
