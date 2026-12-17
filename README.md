@@ -8,7 +8,7 @@ A Windows desktop tool for checking Android devices and compiling eligible apps 
 
 | Download | Use |
 | --- | --- |
-| [[AndroidOptimizer3.exe](https://github.com/mortalmad92/Android-Optimizer/releases/tag/Android-Optimizer-3.0) | Regular mode with per-user settings |
+| [AndroidOptimizer3.exe](https://github.com/mortalmad92/Android-Optimizer/releases/tag/Android-Optimizer-3.0) | Regular mode with per-user settings |
 
 The repository retains its original name for compatibility with update checks. The application version is 3.0.0.
 
